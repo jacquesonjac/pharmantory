@@ -1,0 +1,26 @@
+project_id = "pharmantory"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 15
+
+[db.migrations]
+enabled = true
+schema_paths = []
+
+[auth]
+enabled = true
+site_url = "https://nikae.net/"
+additional_redirect_urls = ["http://localhost:5173", "https://nikae.net/", "https://nikae.net"]
+enable_signup = true
+minimum_password_length = 10
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = true
