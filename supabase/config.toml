@@ -15,8 +15,8 @@ schema_paths = []
 
 [auth]
 enabled = true
-site_url = "https://nikae.net/"
-additional_redirect_urls = ["http://localhost:5173", "https://nikae.net/", "https://nikae.net"]
+site_url = "https://pharmantory.nikae.net/"
+additional_redirect_urls = ["http://localhost:5173", "https://pharmantory.nikae.net/", "https://pharmantory.nikae.net"]
 enable_signup = true
 minimum_password_length = 10
 

@@ -47,7 +47,7 @@ npm run dev
    npx supabase db push
    ```
 
-4. In Supabase Auth settings, set the Site URL and allowed redirect URLs to your local and production app URLs (including `https://nikae.net/`). Keep email confirmation enabled, set the minimum password length to 10, and configure production SMTP, CAPTCHA, rate limits, and admin MFA.
+4. In Supabase Auth settings, set the Site URL and allowed redirect URLs to your local and production app URLs (including `https://pharmantory.nikae.net/`). Keep email confirmation enabled, set the minimum password length to 10, and configure production SMTP, CAPTCHA, rate limits, and admin MFA.
 5. Run `npm run dev`. Registration creates a pharmacy and owner profile through a database trigger; the application reads and saves tenant data using authenticated Supabase requests.
 
 The versioned migrations are the source of truth. `supabase/schema.sql` is a deprecated, inert notice because the old SQL Editor bootstrap did not include the required auth and tenant protections. Never expose the service-role key in the browser.
@@ -101,4 +101,4 @@ For full recovery, rehearse Supabase's managed backup/PITR restore into a separa
 1. Configure the deployment variables described above.
 2. In GitHub, go to **Settings → Pages** and select **GitHub Actions** as the source.
 3. Push to `main`; CI builds and deploys the static frontend.
-4. The repository publishes `nikae.net` through `public/CNAME`. Configure the apex domain's DNS with the GitHub Pages A records and, if desired, a `www` CNAME to `jacquesonjac.github.io`; verify the domain in GitHub Pages settings. Enable **Enforce HTTPS** after the certificate is provisioned. Use a CDN/reverse proxy if you need security response headers.
+4. Configure `pharmantory.nikae.net` as this repository's custom domain in **Settings → Pages**. Add a DNS `CNAME` record for `pharmantory` pointing to `jacquesonjac.github.io`; keep the apex `nikae.net` pointed at the portfolio hub. Enable **Enforce HTTPS** after GitHub provisions the certificate. Use a CDN/reverse proxy if you need security response headers.
